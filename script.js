@@ -17,22 +17,25 @@ const fetchCats = async () => {
 
     let table = `<table>
     `;
-    table += `   <tr>
+
+    table += `          <tr>
                             <th>Cat</th>
-                            <th>Breed</th>
+                            <th>Breed <code>[ID]</code></th>
                             <th>Lifespan</th>
                             <th>Affection Level</th>
                         </tr>
     `;
+
     cats.forEach((cat) => {
-        table += `   <tr>
+        table += `      <tr>
                             <td><img src="${cat.url}" alt="picture of ${cat.breeds[0].name}"></td>
-                            <td>${cat.breeds[0].name}</td>
+                            <td>${cat.breeds[0].name} <code>[${cat.breeds[0].id}]</code></td>
                             <td>${cat.breeds[0].life_span} years</td>
-                            <td>${cat.breeds[0].affection_level}/5</td>
+                            <td>${cat.breeds[0].affection_level}/5 💗</td>
                         </tr>
     `;
     });
+
     table += `</table>
     `;
 
@@ -45,7 +48,7 @@ const constructTableOf = (cats) => {
     let table = `<table>
     `;
 
-    table += `   <tr>
+    table += `          <tr>
                             <th>Cat</th>
                             <th>Breed</th>
                             <th>Lifespan</th>
@@ -54,7 +57,7 @@ const constructTableOf = (cats) => {
         `;
 
     cats.array.forEach((cat) => {
-        table += `   <tr>
+        table += `      <tr>
                             <td><img src="${cat.url}" alt="picture of ${cat.breeds[0].name}"></td>
                             <td>${cat.breeds[0].name}</td>
                             <td>${cat.breeds[0].life_span} years</td>

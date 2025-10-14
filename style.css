@@ -8,10 +8,7 @@
     --text-secondary-color: #bac2de;
 }
 
-*
-
-/* border-box reset */
-    {
+* /* border-box reset */ {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -24,7 +21,6 @@ html {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-
 body {
     min-width: fit-content;
     max-width: 40rem;
@@ -32,34 +28,45 @@ body {
     margin: auto;
 }
 
-body>* {
-    margin: 0.25rem;
+body > * {
+    padding: 0.25rem;
 }
-
 
 header {
-    /* width: 35ch; */
-    font-size: 0.75rem;
+    margin-top: 1rem;
+    font-size: 1rem;
 }
-
 
 table {
     text-align: center;
+
+    border-collapse: separate;
+    border: solid var(--overlay-color) 1px;
+    border-radius: 6px;
 }
 
-th,
-td {
-    border: var(--text-color) solid 1px
+td,
+th {
+    padding: 0.5em;
+
+    border-left: solid var(--overlay-color) 1px;
+    border-top: solid var(--overlay-color) 1px;
+}
+
+th {
+    border-top: none;
+}
+
+td:first-child,
+th:first-child {
+    border-left: none;
 }
 
 img {
     max-width: 10em;
 }
 
-button
-
-/* #output-button */
-    {
+button {
     cursor: pointer;
 
     color: var(--text-color);
@@ -67,11 +74,11 @@ button
 
     width: fit-content;
     padding: 0.5em 1em;
+    margin-top: 2em;
 
     border-color: var(--overlay-color);
     border-radius: 0.75em;
 }
-
 
 footer {
     color: var(--overlay-color);
@@ -91,7 +98,6 @@ a:hover {
     filter: brightness(120%);
 }
 
-
 .flex-column {
     display: flex;
     flex-flow: column;
@@ -101,9 +107,8 @@ a:hover {
 .container {
     width: 100%;
     min-width: 1rem;
-    min-height: 20rem;
 
-    margin: 1rem 0;
+    margin: 0.25em 0;
     padding: 1.5em;
 
     border: var(--overlay-color) solid 0.1rem;
@@ -111,7 +116,7 @@ a:hover {
 }
 
 .output {
-    min-height: 20rem;
+    min-height: 5rem;
 }
 
 .attribution {
