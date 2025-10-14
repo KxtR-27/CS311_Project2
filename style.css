@@ -1,0 +1,91 @@
+:root {
+    --accent-color: #cba6f7; /* mauve */
+    --base-color: #1e1e2e;
+    --overlay-color: #6c7086;
+    --surface-color: #313244;
+    --text-color: #cdd6f4;
+    --text-secondary-color: #bac2de;
+}
+
+* /* border-box reset */ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    color: var(--text-color);
+    background-color: var(--base-color);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    width: fit-content;
+    margin: auto;
+}
+body > * {
+    margin: 0.25rem;
+}
+
+header {
+    /* width: 35ch; */
+    font-size: 0.75rem;
+}
+
+button /* #output-button */ {
+    cursor: pointer;
+
+    color: var(--text-color);
+    background-color: var(--base-color);
+
+    width: fit-content;
+    padding: 0.5em 1em;
+
+    border-color: var(--overlay-color);
+    border-radius: 0.75em;
+}
+
+footer {
+    color: var(--overlay-color);
+    font-size: 0.8rem;
+    font-style: italic;
+    line-height: 1.2rem;
+}
+
+a {
+    color: #8f77ad;
+
+    font-size: 0.8em;
+    line-height: 1rem;
+}
+a:hover {
+    filter: brightness(120%);
+}
+
+.flex-column {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    min-width: 1rem;
+    min-height: 20rem;
+
+    margin: 1rem 0;
+    padding: 1.5em;
+
+    border: var(--overlay-color) solid 0.1rem;
+    border-radius: 1em;
+}
+
+.output {
+    min-height: 20rem;
+}
+
+.attribution {
+    margin-top: 0.5rem;
+    font-size: 0.9em;
+}
