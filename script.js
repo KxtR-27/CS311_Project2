@@ -45,7 +45,6 @@ const fetchCats = async () => {
 
         table += `</table>
     `;
-
         outputArea.innerHTML = table;
     } catch (error) {
         outputArea.innerHTML = "Something went wrong. Please try again.";
